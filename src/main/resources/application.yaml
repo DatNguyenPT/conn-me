@@ -1,0 +1,15 @@
+server:
+  port: 8081
+
+spring:
+  config:
+    import: "optional:classpath:dev.properties"
+  application:
+    name: erp
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: update
